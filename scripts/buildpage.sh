@@ -32,5 +32,5 @@ echo "${0}: error: ${1}: no such file" >&2
 exit 1
 else 
 FILE="${1#pages/}"
-buildpage "${1}" > "public/${FILE}"
+buildpage "${1}" > "public/docs/${FILE}"
 fi

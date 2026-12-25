@@ -4,10 +4,10 @@ echo "Rebuilding site..."
 
 
 rm -rf public
-mkdir public
+mkdir public/docs
 
 
-cp -r assets/* public/
+cp -r assets/* public
 
 
 for page in pages/*.html; do
