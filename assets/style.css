@@ -1,0 +1,152 @@
+
+
+html {
+
+  background: radial-gradient(#e5c2f8, #FFFFFF);
+
+}
+
+body {
+
+  text-align: center;
+}
+
+.mea-culpa-regular {
+  font-family: "Mea Culpa", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.crafty-girls-regular {
+  font-family: "Crafty Girls", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.banniere {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+
+
+.navigation {
+
+  padding: 30px 20px;
+  text-align: center;
+  position: fixed;
+  left: 0;
+  top: 28%;
+  border-left: 5px;
+  background: rgba(242, 154, 255, 0.17);
+  border-radius: 15px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(242, 154, 255, 1);
+
+
+}
+
+.liens {
+
+  display: inline-block;
+  text-decoration: none;
+  padding: 40px 20px;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  font-size: 30px;
+  background-color: #e5c2f8;
+  border-radius: 100px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+
+}
+
+.icon {
+
+  width: 80px;
+  object-position: center;
+  margin: auto;
+}
+
+.deco {
+
+  width: 300px;
+  margin: auto;
+}
+
+
+h1#accueil-text {
+
+  padding-top: 350px;
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #b68dce;
+  margin: auto;
+  font-size: 200px;
+
+}
+
+p#Citation {
+
+  padding-inline: 300px;
+  text-align: left;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  margin: auto;
+  font-size: 40px;
+
+}
+
+p#Signature {
+  padding-inline: 550px;
+  text-align: Right;
+  font-family:  "Mea Culpa";
+  color: #5c4964;
+  font-size: 30px;
+}
+
+h1#Emmyjones {
+
+  padding-top: 50px;
+  padding-bottom: 70px;
+  text-align: center;
+  font-family:  "Crafty Girls";
+  color: #9876AB;
+  margin: auto;
+  font-size: 50px;
+
+}
+
+p#Description_Emmy {
+
+  padding-inline: 300px;
+  text-align: left;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  margin: auto;
+  font-size: 30px;
+}
+
+p#liens {
+
+  padding-inline: 400px;
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  margin: auto;
+  font-size: 30px;
+}
+
+footer {
+  color: #5c4964;s
+  margin: auto;
+}
