@@ -1,4 +1,4 @@
-PAGES := $(patsubst pages/%.html,public/docs/%.html,$(wildcard pages/*.html))
+PAGES := $(patsubst pages/%.html,public/%.html,$(wildcard pages/*.html))
 SCRIPTS := scripts
 ASSETS := assets
 
@@ -9,8 +9,12 @@ assets-copy:
 	cp -r $(ASSETS) public/
 
 
-public/docs/%.html: pages/%.html layout/before.html layout/after.html $(SCRIPTS)/buildpage.sh
-	@mkdir -p public/docs
+public/: $(ASSETS)
+	mkdir -p public
+	cp -r $(ASSETS)/* public/
+
+public/%.html: pages/%.html layout/before.html layout/after.html $(SCRIPTS)/buildpage.sh
+	@mkdir -p public
 	$(SCRIPTS)/buildpage.sh $<
 
 
