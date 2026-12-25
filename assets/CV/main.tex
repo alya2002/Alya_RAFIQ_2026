@@ -1,0 +1,39 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+% Choose bibliography style for formatting list of publications
+\usepackage[style=ieee,url=false,doi=false,maxbibnames=99,sorting=ydnt,dashed=false]{biblatex}
+\bibliography{papers}
+
+% Choose theme, e.g. black, RedViolet, ForestGreen, MidnightBlue
+\def\theme{MidnightBlue}
+
+% More predefined colors can be found in 
+% https://en.wikibooks.org/wiki/LaTeX/Colors
+% Example photograph taken from Wikimedia Commons
+% https://commons.wikimedia.org/wiki/File:Kiara_Krit_passport.jpg
+
+\usepackage{style}
+
+\boldname{RAFIQ}{Alya}{N.}
+
+\begin{document}
+
+% Heading
+\headinginline{Alya RAFIQ}{
+    Website: \website{alyarafiq-2026.com} \\ 
+    Email: \email{alyarafiq.pro@gmail.com} \\
+    GitHub: \github{alya2002}
+}
+% Page One
+\import{sections/}{education.tex}
+\import{sections/}{experience.tex}
+\import{sections/}{diplomes.tex}
+\sidebyside
+    {\import{sections/}{skills.tex}}
+    {\import{sections/}{languages.tex}}
+
+\pagebreak
+
+\end{document}
+
